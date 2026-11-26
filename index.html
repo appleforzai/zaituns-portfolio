@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Zaitun Fairon Ali | Web Design Portfolio</title>
+    <meta name="description" content="Explore Zaitun Fairon Ali's student portfolio featuring web design, C# programming, school projects, and technical skills.">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+        <div class="shell header-inner">
+            <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">Z</span> Zaitun's Portfolio</a>
+            <nav aria-label="Main navigation">
+                <ul class="nav-list">
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="shell" id="main-content" tabindex="-1">
+        <section class="hero" aria-labelledby="home-title">
+            <div>
+                <p class="eyebrow">Student portfolio · ITSE 1301</p>
+                <h1 id="home-title">Hi, I’m <em>Zaitun.</em></h1>
+                <p class="lead">I’m a high school senior taking dual-credit classes at Dallas College. This portfolio shares my school projects and what I’m learning about web design, programming, and technology.</p>
+                <a class="button" href="projects.html">View my projects <span aria-hidden="true">↗</span></a>
+            </div>
+            <img class="hero-art" src="images/portfolio-mark.svg" alt="" width="520" height="420">
+        </section>
+
+        <section class="feature" aria-labelledby="intro-title">
+            <div class="feature-copy">
+                <p class="eyebrow">Planned video</p>
+                <h2 id="intro-title">A short introduction</h2>
+                <p>I plan to talk about who I am, show a few school projects, and share what I’m learning in my classes.</p>
+                <p>When I record it, I’ll add captions for speech and important sounds, plus a text transcript with descriptions of anything important shown on screen.</p>
+            </div>
+            <figure class="video-preview">
+                <video controls preload="none" poster="images/intro-planned.svg"
+                       aria-label="Planned introduction video" aria-describedby="video-status">
+                    <!-- After recording, add these files and move the source and track out of the template. -->
+                    <template>
+                        <source src="media/portfolio-intro.mp4" type="video/mp4">
+                        <track kind="captions" src="media/portfolio-intro-en.vtt" srclang="en" label="English" default>
+                    </template>
+                    <p>Your browser does not support the video element. A transcript will be available here once the video is recorded.</p>
+                </video>
+                <figcaption id="video-status">Preview only. The video has yet to be recorded.</figcaption>
+            </figure>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="shell footer-inner">
+            <span>Zaitun Fairon Ali</span>
+            <span>Dallas College · ITSE 1301</span>
+        </div>
+    </footer>
+</body>
+</html>

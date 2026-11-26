@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact | Zaitun Fairon Ali</title>
+    <meta name="description" content="Visit Zaitun Fairon Ali's contact page and try an accessible practice contact form built with HTML, CSS, and JavaScript.">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/contact.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+        <div class="shell header-inner">
+            <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">Z</span> Zaitun's Portfolio</a>
+            <nav aria-label="Main navigation">
+                <ul class="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="shell" id="main-content" tabindex="-1">
+        <header class="page-intro">
+            <p class="eyebrow">Contact</p>
+            <h1>Get in touch</h1>
+            <p class="lead">Try the contact form I built for this portfolio.</p>
+        </header>
+
+        <form class="panel contact-form" id="contact-form" method="post" aria-describedby="form-note">
+            <p class="form-note" id="form-note">This is a practice form. It checks your entries in the browser and does not send or save messages. Fields marked with * are required.</p>
+            <div class="form-fields">
+                <div class="field">
+                    <label for="name">Name <span aria-hidden="true">*</span></label>
+                    <input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required>
+                </div>
+                <div class="field">
+                    <label for="email">Email <span aria-hidden="true">*</span></label>
+                    <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+                </div>
+                <div class="field field-wide">
+                    <label for="phone">Phone <span class="optional">(optional)</span></label>
+                    <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="(555) 123-4567">
+                </div>
+                <div class="field field-wide">
+                    <label for="message">Message <span aria-hidden="true">*</span></label>
+                    <textarea id="message" name="message" rows="5" placeholder="What would you like to say?" required></textarea>
+                </div>
+            </div>
+            <div class="form-actions">
+                <button class="button" type="submit" disabled>Submit</button>
+                <p id="form-status" role="status"></p>
+            </div>
+            <noscript><p>Enable JavaScript to try the practice form.</p></noscript>
+        </form>
+    </main>
+    <footer class="site-footer">
+        <div class="shell footer-inner">
+            <span>Zaitun Fairon Ali</span>
+            <span>Dallas College · ITSE 1301</span>
+        </div>
+    </footer>
+</body>
+</html>
