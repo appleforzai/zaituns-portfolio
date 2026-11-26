@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="276" viewBox="0 0 480 276">
+  <rect width="480" height="276" fill="#ddd0f2"/>
+  <circle cx="59" cy="245" r="99" fill="#c6a8ed" opacity=".52"/>
+  <rect x="57" y="42" width="382" height="198" rx="13" fill="#c2addd"/>
+  <rect x="49" y="33" width="382" height="198" rx="13" fill="#302044"/>
+  <path d="M62 33h356a13 13 0 0 1 13 13v23H49V46a13 13 0 0 1 13-13z" fill="#52346b"/>
+  <g fill="#f0ddff"><circle cx="68" cy="51" r="3"/><circle cx="81" cy="51" r="3"/><circle cx="94" cy="51" r="3"/></g>
+  <text x="111" y="56" fill="#f5eaff" font-family="Consolas,monospace" font-size="15">Program.cs</text>
+  <g font-family="Consolas,monospace" font-size="15">
+    <text x="68" y="105" fill="#e2baff">for (int i = 1; i &lt;= 3; i++)</text>
+    <text x="68" y="129" fill="#f8f1ff">{</text>
+    <text x="86" y="153" fill="#f8f1ff">Console.WriteLine(i);</text>
+    <text x="68" y="177" fill="#f8f1ff">}</text>
+  </g>
+  <rect x="345" y="86" width="69" height="116" rx="6" fill="#4b325e"/>
+  <text x="360" y="110" fill="#f0d6ff" font-family="Arial,sans-serif" font-size="11">OUTPUT</text>
+  <text x="365" y="137" fill="#fff" font-family="Consolas,monospace" font-size="15">1<tspan x="365" dy="21">2</tspan><tspan x="365" dy="21">3</tspan></text>
+</svg>
