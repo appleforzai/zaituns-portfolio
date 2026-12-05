@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
-  <rect width="640" height="360" fill="#eadcfb"/>
-  <path d="M0 70h640M0 290h640M96 0v360M544 0v360" stroke="#dbc4f3" stroke-width="2"/>
-  <circle cx="320" cy="157" r="89" fill="#f6efff" stroke="#d4bbf1" stroke-width="2"/>
-  <rect x="281" y="129" width="62" height="53" rx="10" fill="none" stroke="#6332a3" stroke-width="6"/>
-  <path d="m343 149 24-13v39l-24-13" fill="none" stroke="#6332a3" stroke-width="6" stroke-linejoin="round"/>
-  <text x="320" y="267" text-anchor="middle" fill="#492176" font-family="Arial,sans-serif" font-size="19" font-weight="bold" letter-spacing="4">VIDEO PLANNED</text>
-</svg>
